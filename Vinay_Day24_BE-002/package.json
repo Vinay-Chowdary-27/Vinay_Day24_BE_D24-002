@@ -1,0 +1,22 @@
+{
+  "name": "vinay_day24_be-002",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  
+  "scripts": {
+    "backup": "node scripts/backup.js",
+    "benchmark": "node scripts/benchmark.js",
+    "integrity": "node scripts/integrityCheck.js"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.6.0",
+    "pg": "^8.22.0"
+  }
+}
